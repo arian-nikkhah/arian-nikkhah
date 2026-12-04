@@ -1,4 +1,4 @@
-### Hi, I'm Arian Nikkhah
+### Hi, I'm Arian
 
 I am a **Biomedical Engineer** focused on analyzing and modeling biological, physiological, and acoustic data—turning noisy real-world recordings and time-series measurements into reproducible, leakage-free predictive models.
 
